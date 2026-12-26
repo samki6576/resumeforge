@@ -33,6 +33,7 @@ export default function AuthScreen({ defaultMode = "register" }) {
   return (
     <div className="min-h-screen bg-[#f8f9fc] flex items-center justify-center p-4 sm:p-6 font-sans">
       <div className="w-full max-w-[1040px] bg-white rounded-[28px] shadow-[0_20px_60px_rgba(0,0,0,0.12)] overflow-hidden grid grid-cols-1 md:grid-cols-2 min-h-[600px]">
+        
         {/* LEFT BLUE PANEL */}
         <div className="relative bg-gradient-to-br from-[#2b35af] via-[#242ca0] to-[#151b70] text-white p-10 sm:p-12 flex flex-col justify-between overflow-hidden">
           <svg className="absolute inset-0 w-full h-full opacity-20 pointer-events-none" viewBox="0 0 500 600" fill="none">
@@ -84,7 +85,11 @@ export default function AuthScreen({ defaultMode = "register" }) {
               {isRegister ? (
                 <>
                   Already have an account?{" "}
-                  <button type="button" onClick={() => { setIsRegister(false); setError(""); }} className="font-semibold text-gray-900 underline hover:text-indigo-600">
+                  <button
+                    type="button"
+                    onClick={() => { setIsRegister(false); setError(""); }}
+                    className="font-semibold text-gray-900 underline hover:text-indigo-600"
+                  >
                     Login now
                   </button>
                   , it's FREE! Takes less than a minute.
@@ -92,7 +97,11 @@ export default function AuthScreen({ defaultMode = "register" }) {
               ) : (
                 <>
                   Don't have an account?{" "}
-                  <button type="button" onClick={() => { setIsRegister(true); setError(""); }} className="font-semibold text-gray-900 underline hover:text-indigo-600">
+                  <button
+                    type="button"
+                    onClick={() => { setIsRegister(true); setError(""); }}
+                    className="font-semibold text-gray-900 underline hover:text-indigo-600"
+                  >
                     Create a new account
                   </button>{" "}
                   now, it's FREE! Takes less than a minute.
@@ -159,6 +168,16 @@ export default function AuthScreen({ defaultMode = "register" }) {
                 </button>
               </div>
             </form>
+
+            <div className="mt-6 text-center">
+              <button
+                type="button"
+                onClick={() => { setIsRegister(!isRegister); setError(""); }}
+                className="text-[11px] text-gray-400 hover:text-gray-700 transition-colors"
+              >
+                {isRegister ? "Already have an account? Login here" : "Need an account? Register here"}
+              </button>
+            </div>
           </div>
         </div>
       </div>
