@@ -1,10 +1,9 @@
 import React, { createContext, useState, useContext, useEffect } from "react";
 import axios from "axios";
-import { useAuth } from "../../context/AuthContext"; // ✅ correct path from components/Auth/
 
 const AuthContext = createContext();
 
-// ✅ MUST be a named export
+// ✅ Named export for useAuth
 export const useAuth = () => useContext(AuthContext);
 
 export const AuthProvider = ({ children }) => {
