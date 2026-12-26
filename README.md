@@ -2,7 +2,8 @@
 
 <div align="center">
 
-![ResumeForge Logo](https://resumeforge.vercel.app/logo.jpeg)
+<img width="1873" height="947" alt="Screenshot (271)" src="https://github.com/user-attachments/assets/7d5d9c72-b95e-4948-808f-497395298892" />
+
 
 **An intelligent web application that uses AI to help users create professional resumes with personalized bullet points, multiple templates, and PDF export.**
 
