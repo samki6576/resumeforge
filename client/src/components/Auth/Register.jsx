@@ -2,6 +2,8 @@
 import { useAuth } from '../../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import toast from 'react-hot-toast';
+import AuthScreen from "./AuthScreen";
+
 
 const Register = () => {
   const [name, setName] = useState('');
