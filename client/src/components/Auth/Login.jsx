@@ -2,6 +2,7 @@
 import { useAuth } from '../../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import toast from 'react-hot-toast';
+import AuthScreen from "./AuthScreen";
 
 const Login = () => {
   const [email, setEmail] = useState('');
